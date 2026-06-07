@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Analytics Dashboard</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="dashboard-container">
+      <h1>📊 AI Analytics Dashboard</h1>
+
+      <div class="stats-grid">
+        <div class="card">
+          <h2>130</h2>
+          <p>Total Articles</p>
+        </div>
+
+        <div class="card">
+          <h2>235</h2>
+          <p>TF-IDF Features</p>
+        </div>
+
+        <div class="card">
+          <h2>5</h2>
+          <p>Categories</p>
+        </div>
+
+        <div class="card">
+          <h2>0.0167</h2>
+          <p>Silhouette Score</p>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <h2>📈 Category Distribution</h2>
+
+        <canvas id="categoryChart"></canvas>
+      </div>
+    </div>
+
+    <script>
+      const ctx = document.getElementById("categoryChart");
+
+      new Chart(ctx, {
+        type: "bar",
+
+        data: {
+          labels: ["Technology", "Sports", "Politics", "Business", "Health"],
+
+          datasets: [
+            {
+              label: "Articles",
+
+              data: [30, 30, 30, 20, 20],
+
+              borderWidth: 1,
+            },
+          ],
+        },
+
+        options: {
+          responsive: true,
+
+          plugins: {
+            legend: {
+              labels: {
+                color: "white",
+              },
+            },
+          },
+
+          scales: {
+            x: {
+              ticks: {
+                color: "white",
+              },
+            },
+
+            y: {
+              ticks: {
+                color: "white",
+              },
+            },
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

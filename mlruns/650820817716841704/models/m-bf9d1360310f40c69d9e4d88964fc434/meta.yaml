@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Jeevasri T/OneDrive/Desktop/news_clustering_app/mlruns/650820817716841704/models/m-bf9d1360310f40c69d9e4d88964fc434/artifacts
+creation_timestamp: 1780035099091
+experiment_id: '650820817716841704'
+last_updated_timestamp: 1780035104336
+model_id: m-bf9d1360310f40c69d9e4d88964fc434
+model_type: null
+name: kmeans_model
+source_run_id: 41db5a1ee6844809a301a38e09fea002
+status: 2
+status_message: null

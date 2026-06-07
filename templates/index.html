@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>NewsCluster AI</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="glass">
+        <h1>🧠 NewsCluster AI</h1>
+
+        <p class="subtitle">
+          AI-powered News Classification using NLP & Unsupervised Learning
+        </p>
+
+        <form method="POST" enctype="multipart/form-data">
+          <textarea
+            name="news"
+            placeholder="Paste your news article here..."
+          ></textarea>
+          <input type="file" name="file" class="file-input" />
+
+          <button type="submit" id="analyzeBtn">Analyse Article 🚀</button>
+
+          <div id="loading">
+            <p>🧠 Analyzing article...</p>
+
+            <p>📊 Finding nearest cluster...</p>
+
+            <p>⚡ AI processing...</p>
+          </div>
+
+          <a href="/dashboard" class="dashboard-btn">
+            View Analytics Dashboard 📊
+          </a>
+        </form>
+
+        {% if prediction %}
+
+        <div class="result">
+          <h2>Prediction Result</h2>
+
+          <p class="category">{{ prediction }}</p>
+        </div>
+
+        {% endif %}
+      </div>
+    </div>
+  </body>
+  <script>
+    const form = document.querySelector("form");
+
+    const loading = document.getElementById("loading");
+
+    form.addEventListener("submit", () => {
+      loading.style.display = "block";
+    });
+  </script>
+</html>

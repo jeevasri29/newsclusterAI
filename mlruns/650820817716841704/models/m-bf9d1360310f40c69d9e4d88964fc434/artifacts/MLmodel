@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/Jeevasri T/OneDrive/Desktop/news_clustering_app/mlruns/650820817716841704/models/m-bf9d1360310f40c69d9e4d88964fc434/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-bf9d1360310f40c69d9e4d88964fc434
+model_size_bytes: 8644
+model_uuid: m-bf9d1360310f40c69d9e4d88964fc434
+prompts: null
+run_id: 41db5a1ee6844809a301a38e09fea002
+utc_time_created: '2026-05-29 06:11:39.159854'
